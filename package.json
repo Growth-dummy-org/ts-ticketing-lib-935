@@ -1,0 +1,14 @@
+{
+  "name": "ts-ticketing-lib-935",
+  "version": "0.1.2",
+  "description": "TypeScript ticketing utility library",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "private": true,
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.3"
+  }
+}
